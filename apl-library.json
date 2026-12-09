@@ -1,20 +1,20 @@
 {
-  "name": "pyjsg",
-  "package": "PyJSG",
-  "version": "1.0.0",
-  "title": "مكتبة pyjsg — مكتبة pyjsg للغة APL للغة APL",
-  "description": "مكتبة pyjsg للغة APL. كلمات عربية للغة APL تلف حزمة pyjsg.",
-  "entry": "pyjsg_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "PyJSG"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyjsg"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyjsg"
+ "name": "pyjsg",
+ "package": "PyJSG",
+ "version": "1.0.0",
+ "title": "مكتبة pyjsg للغة APL",
+ "description": "مكتبة pyjsg للغة APL. كلمات عربية للغة APL تلف حزمة pyjsg.",
+ "entry": "pyjsg_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "PyJSG"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyjsg"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyjsg"
 }
